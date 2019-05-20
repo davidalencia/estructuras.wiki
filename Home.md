@@ -27,7 +27,7 @@
     -   [dfs][23]
         -   [Parameters][24]
 
-## List
+# List
 
 ### add
 
@@ -102,7 +102,7 @@ Method to know the size (the number of elements) of our list.
 
 Returns **[number][28]** size, with size >= 0.
 
-## BinaryTree
+# BinaryTree
 
 ### Parameters
 

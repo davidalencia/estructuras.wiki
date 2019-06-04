@@ -3,31 +3,59 @@
 ### Table of Contents
 
 -   [List][1]
-    -   [add][2]
-        -   [Parameters][3]
-    -   [remove][4]
-        -   [Parameters][5]
-    -   [contains][6]
-        -   [Parameters][7]
-    -   [isEmpty][8]
-    -   [forEach][9]
+    -   [size][2]
+    -   [back][3]
+    -   [front][4]
+    -   [add][5]
+        -   [Parameters][6]
+    -   [push][7]
+        -   [Parameters][8]
+    -   [unshift][9]
         -   [Parameters][10]
-    -   [get][11]
+    -   [remove][11]
         -   [Parameters][12]
-    -   [getIndex][13]
-        -   [Parameters][14]
-    -   [array][15]
-    -   [size][16]
--   [BinaryTree][17]
-    -   [Parameters][18]
-    -   [add][19]
-        -   [Parameters][20]
-    -   [forEach][21]
-        -   [Parameters][22]
-    -   [dfs][23]
-        -   [Parameters][24]
+    -   [pop][13]
+    -   [shift][14]
+    -   [isEmpty][15]
+    -   [contains][16]
+        -   [Parameters][17]
+    -   [forEach][18]
+        -   [Parameters][19]
+    -   [get][20]
+        -   [Parameters][21]
+    -   [set][22]
+        -   [Parameters][23]
+    -   [getIndex][24]
+        -   [Parameters][25]
+    -   [toArray][26]
+-   [BinaryTree][27]
+    -   [Parameters][28]
+    -   [add][29]
+        -   [Parameters][30]
+    -   [forEach][31]
+        -   [Parameters][32]
+    -   [dfs][33]
+        -   [Parameters][34]
 
-# List
+## List
+
+### size
+
+Method to know the size (the number of elements) of our list.
+
+Returns **[number][35]** size, with size >= 0.
+
+### back
+
+Let us peek the last element of the list.
+
+Returns **[Object][36]** the last element.
+
+### front
+
+Let us peek the last element of the list.
+
+Returns **[Object][36]** the last element.
 
 ### add
 
@@ -35,7 +63,23 @@ Adds the element to the list.
 
 #### Parameters
 
--   `element` **[Object][25]** the element that will be added to the list.
+-   `element` **[Object][36]** the element that will be added to the list.
+
+### push
+
+Pushes an element to the end of the list.
+
+#### Parameters
+
+-   `element` **[Object][36]** the element that will be added to the list.
+
+### unshift
+
+Unshifts an element. i.e. adds an element to the start of the list.
+
+#### Parameters
+
+-   `element` **[Object][36]** the element that will be added to the list.
 
 ### remove
 
@@ -43,7 +87,27 @@ Removes the element from the list.
 
 #### Parameters
 
--   `element` **[Object][25]** the element that will be removed from the list.
+-   `element` **[Object][36]** the element that will be removed from the list.
+
+### pop
+
+Pops an element. i.e. returns the last element of the list and gets removed
+from the list.
+
+Returns **[Object][36]** the last element of the list.
+
+### shift
+
+Shifts an element. i.e. returns the first element of the list and gets
+removed from the list.
+
+Returns **[Object][36]** the first element of the list.
+
+### isEmpty
+
+Method to know if our list is empty
+
+Returns **[boolean][37]** true if the list is empty, false otherwise.
 
 ### contains
 
@@ -51,15 +115,9 @@ Let us know if the element is contained in the list.
 
 #### Parameters
 
--   `element` **[Object][25]** the element that may or not be in the list.
+-   `element` **[Object][36]** the element that may or not be in the list.
 
-Returns **[boolean][26]** true if the element is contained false otherwise.
-
-### isEmpty
-
-Method to know if our list is empty
-
-Returns **[boolean][26]** true if the list is empty, false otherwise.
+Returns **[boolean][37]** true if the element is contained false otherwise.
 
 ### forEach
 
@@ -67,7 +125,7 @@ forEach implementation for list.
 
 #### Parameters
 
--   `f` **[function][27]** an anonimus function with the behaviour
+-   `f` **[function][38]** an anonimus function with the behaviour
                                         desire for each element. (optional, default `console.log`)
 
 ### get
@@ -76,9 +134,19 @@ Returns the i element of the list.
 
 #### Parameters
 
--   `i` **[number][28]** the index of our element.
+-   `i` **[number][35]** the index of our element.
 
-Returns **[Object][25]** the element in the i index.
+Returns **[Object][36]** the element in the i index or null if the i is equal or
+                 bigger than size or i is smaller than 0.
+
+### set
+
+Changes the i element of the list.
+
+#### Parameters
+
+-   `i` **[number][35]** the index of our element. Only  if 0&lt;i&lt;this.size
+-   `element` **[Object][36]** the new value.
 
 ### getIndex
 
@@ -86,27 +154,21 @@ Returns the index of the element searched.
 
 #### Parameters
 
--   `element` **[Object][25]** the element to be searched.
+-   `element` **[Object][36]** the element to be searched.
 
-Returns **[number][28]** the index of the element or -1 in case it doesn't exist.
+Returns **[number][35]** the index of the element or -1 in case it doesn't exist.
 
-### array
+### toArray
 
 Returns an array with all the elements.
 
-Returns **[Array][29]** an array with all the elements in the same order.
+Returns **[Array][39]** an array with all the elements in the same order.
 
-### size
-
-Method to know the size (the number of elements) of our list.
-
-Returns **[number][28]** size, with size >= 0.
-
-# BinaryTree
+## BinaryTree
 
 ### Parameters
 
--   `comparator` **[function][27]** the function that will be used
+-   `comparator` **[function][38]** the function that will be used
                       as comparator in the tree it most return true if it is
                       greatter or equal. (optional, default `(a,b)=>a>=b`)
 
@@ -116,7 +178,7 @@ Adds an element to the tree, the element can't be null.
 
 #### Parameters
 
--   `element` **[Object][25]** the element that will be added to the tree.
+-   `element` **[Object][36]** the element that will be added to the tree.
 
 ### forEach
 
@@ -125,9 +187,9 @@ but it will do it in dfs if there is no argument.
 
 #### Parameters
 
--   `f` **[function][27]** an anonimus function with the behaviour
+-   `f` **[function][38]** an anonimus function with the behaviour
                                       desire for each element. (optional, default `console.log`)
--   `walk` **[String][30]** walk must eithier "dfs" or "bfs" any other
+-   `walk` **[String][40]** walk must eithier "dfs" or "bfs" any other
                                  string will end in nothing. (optional, default `"dfs"`)
 
 ### dfs
@@ -136,69 +198,89 @@ Goes through the tree in dfs  in preorder.
 
 #### Parameters
 
--   `f` **[function][27]** an anonimus function with the behaviour
+-   `f` **[function][38]** an anonimus function with the behaviour
                                       desire for each element. (optional, default `console.log`)
--   `order` **[String][30]** the order in which we are going to walk
+-   `order` **[String][40]** the order in which we are going to walk
                                  through the tree it most be "pre", "in" or
                                  "post" any other string will end in nothing
                                  being done. (optional, default `"in"`)
 
 [1]: #list
 
-[2]: #add
+[2]: #size
 
-[3]: #parameters
+[3]: #back
 
-[4]: #remove
+[4]: #front
 
-[5]: #parameters-1
+[5]: #add
 
-[6]: #contains
+[6]: #parameters
 
-[7]: #parameters-2
+[7]: #push
 
-[8]: #isempty
+[8]: #parameters-1
 
-[9]: #foreach
+[9]: #unshift
 
-[10]: #parameters-3
+[10]: #parameters-2
 
-[11]: #get
+[11]: #remove
 
-[12]: #parameters-4
+[12]: #parameters-3
 
-[13]: #getindex
+[13]: #pop
 
-[14]: #parameters-5
+[14]: #shift
 
-[15]: #array
+[15]: #isempty
 
-[16]: #size
+[16]: #contains
 
-[17]: #binarytree
+[17]: #parameters-4
 
-[18]: #parameters-6
+[18]: #foreach
 
-[19]: #add-1
+[19]: #parameters-5
 
-[20]: #parameters-7
+[20]: #get
 
-[21]: #foreach-1
+[21]: #parameters-6
 
-[22]: #parameters-8
+[22]: #set
 
-[23]: #dfs
+[23]: #parameters-7
 
-[24]: #parameters-9
+[24]: #getindex
 
-[25]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+[25]: #parameters-8
 
-[26]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[26]: #toarray
 
-[27]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
+[27]: #binarytree
 
-[28]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+[28]: #parameters-9
 
-[29]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
+[29]: #add-1
 
-[30]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
+[30]: #parameters-10
+
+[31]: #foreach-1
+
+[32]: #parameters-11
+
+[33]: #dfs
+
+[34]: #parameters-12
+
+[35]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+
+[36]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+
+[37]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+
+[38]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
+
+[39]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
+
+[40]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String

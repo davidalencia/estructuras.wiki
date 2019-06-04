@@ -1,4 +1,4 @@
 # Estructuras Wiki
-List
+**[List][1]**
 
-BinaryTree
+**[BinaryTree][2]**

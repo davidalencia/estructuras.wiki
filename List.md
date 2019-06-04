@@ -34,24 +34,28 @@
 ### size
 
 Method to know the size (the number of elements) of our list.
+O(1)
 
 Returns **[number][27]** size, with size >= 0.
 
 ### back
 
 Let us peek the last element of the list.
+O(1)
 
 Returns **[Object][28]** the last element.
 
 ### front
 
 Let us peek the last element of the list.
+O(1)
 
 Returns **[Object][28]** the last element.
 
 ### add
 
 Adds the element to the list.
+O(1)
 
 #### Parameters
 
@@ -60,6 +64,7 @@ Adds the element to the list.
 ### push
 
 Pushes an element to the end of the list.
+O(1)
 
 #### Parameters
 
@@ -68,6 +73,7 @@ Pushes an element to the end of the list.
 ### unshift
 
 Unshifts an element. i.e. adds an element to the start of the list.
+O(1)
 
 #### Parameters
 
@@ -76,6 +82,7 @@ Unshifts an element. i.e. adds an element to the start of the list.
 ### remove
 
 Removes the element from the list.
+O(1)
 
 #### Parameters
 
@@ -85,6 +92,7 @@ Removes the element from the list.
 
 Pops an element. i.e. returns the last element of the list and gets removed
 from the list.
+O(1)
 
 Returns **[Object][28]** the last element of the list.
 
@@ -92,18 +100,21 @@ Returns **[Object][28]** the last element of the list.
 
 Shifts an element. i.e. returns the first element of the list and gets
 removed from the list.
+O(1)
 
 Returns **[Object][28]** the first element of the list.
 
 ### isEmpty
 
 Method to know if our list is empty
+O(1)
 
 Returns **[boolean][29]** true if the list is empty, false otherwise.
 
 ### contains
 
 Let us know if the element is contained in the list.
+O(n)
 
 #### Parameters
 
@@ -114,6 +125,7 @@ Returns **[boolean][29]** true if the element is contained false otherwise.
 ### forEach
 
 forEach implementation for list.
+O(n)
 
 #### Parameters
 
@@ -123,6 +135,7 @@ forEach implementation for list.
 ### get
 
 Returns the i element of the list.
+O(n)
 
 #### Parameters
 
@@ -134,6 +147,7 @@ Returns **[Object][28]** the element in the i index or null if the i is equal or
 ### set
 
 Changes the i element of the list.
+O(n)
 
 #### Parameters
 
@@ -143,6 +157,7 @@ Changes the i element of the list.
 ### getIndex
 
 Returns the index of the element searched.
+O(n)
 
 #### Parameters
 
@@ -153,6 +168,7 @@ Returns **[number][27]** the index of the element or -1 in case it doesn't exist
 ### toArray
 
 Returns an array with all the elements.
+O(n)
 
 Returns **[Array][31]** an array with all the elements in the same order.
 

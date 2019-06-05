@@ -19,40 +19,14 @@
         -   [Parameters][15]
     -   [isEmpty][16]
     -   [toArray][17]
--   [List][18]
-    -   [size][19]
-    -   [back][20]
-    -   [front][21]
-    -   [add][22]
-        -   [Parameters][23]
-    -   [push][24]
-        -   [Parameters][25]
-    -   [unshift][26]
-        -   [Parameters][27]
-    -   [remove][28]
-        -   [Parameters][29]
-    -   [pop][30]
-    -   [shift][31]
-    -   [isEmpty][32]
-    -   [contains][33]
-        -   [Parameters][34]
-    -   [forEach][35]
-        -   [Parameters][36]
-    -   [get][37]
-        -   [Parameters][38]
-    -   [set][39]
-        -   [Parameters][40]
-    -   [getIndex][41]
-        -   [Parameters][42]
-    -   [toArray][43]
 
 ## BinaryTree
 
 ### Parameters
 
--   `arr` **[Array][44]** the tree is instantiated with an empty tree unless
+-   `arr` **[Array][18]** the tree is instantiated with an empty tree unless
                             an Array is passed as parameter. (optional, default `[]`)
--   `comparator` **[function][45]** the function
+-   `comparator` **[function][19]** the function
                                                             that will be used. (optional, default `(a,b)=>a==b?0:a>b?1:-1`)
 
 ### size
@@ -60,7 +34,7 @@
 Method to know the size (the number of elements) of our tree.
 O(1)
 
-Returns **[number][46]** size, with size >= 0.
+Returns **[number][20]** size, with size >= 0.
 
 ### add
 
@@ -69,7 +43,7 @@ O(n)
 
 #### Parameters
 
--   `element` **[Object][47]** the element that will be added to the tree.
+-   `element` **[Object][21]** the element that will be added to the tree.
 
 ### remove
 
@@ -79,7 +53,7 @@ O(n)
 
 #### Parameters
 
--   `element` **[Object][47]** the element that will be removed.
+-   `element` **[Object][21]** the element that will be removed.
 
 ### contains
 
@@ -88,7 +62,7 @@ O(n)
 
 #### Parameters
 
--   `element` **[Object][47]** the element that will be searched.
+-   `element` **[Object][21]** the element that will be searched.
 
 ### forEach
 
@@ -99,11 +73,11 @@ O(n)
 
 #### Parameters
 
--   `f` **[function][45]** an anonimus function with the behaviour
+-   `f` **[function][19]** an anonimus function with the behaviour
                                       desire for each element. (optional, default `console.log`)
--   `walk` **[String][48]** walk must eithier "dfs" or "bfs" any other
+-   `walk` **[String][22]** walk must eithier "dfs" or "bfs" any other
                                  string will end in nothing. (optional, default `"dfs"`)
--   `dfsType` **[String][48]** if the walk is dfs then you can choose a
+-   `dfsType` **[String][22]** if the walk is dfs then you can choose a
                                    type "pre", "in" or "post". (optional, default `"in"`)
 
 ### dfs
@@ -113,11 +87,11 @@ O(n)
 
 #### Parameters
 
--   `order` **[String][48]** the order in which we are going to walk
+-   `order` **[String][22]** the order in which we are going to walk
                                  through the tree it most be "pre", "in" or
                                  "post" any other string will end in nothing
                                  being done. (optional, default `"in"`)
--   `f` **[function][45]** an anonimus function with the behaviour
+-   `f` **[function][19]** an anonimus function with the behaviour
                                       desire for each element. (optional, default `console.log`)
 
 ### bfs
@@ -127,7 +101,7 @@ O(n)
 
 #### Parameters
 
--   `f` **[function][45]** an anonimus function with the behaviour
+-   `f` **[function][19]** an anonimus function with the behaviour
                                       desire for each element. (optional, default `console.log`)
 
 ### isEmpty
@@ -135,7 +109,7 @@ O(n)
 Method to know if our tree is empty
 O(1)
 
-Returns **[boolean][49]** true if the tree is empty, false otherwise.
+Returns **[boolean][23]** true if the tree is empty, false otherwise.
 
 ### toArray
 
@@ -144,149 +118,6 @@ higher).
 O(n)
 
 Returns **any** an array with the elements.
-
-## List
-
-### size
-
-Method to know the size (the number of elements) of our list.
-O(1)
-
-Returns **[number][46]** size, with size >= 0.
-
-### back
-
-Let us peek the last element of the list.
-O(1)
-
-Returns **[Object][47]** the last element.
-
-### front
-
-Let us peek the last element of the list.
-O(1)
-
-Returns **[Object][47]** the last element.
-
-### add
-
-Adds the element to the list.
-O(1)
-
-#### Parameters
-
--   `element` **[Object][47]** the element that will be added to the list.
-
-### push
-
-Pushes an element to the end of the list.
-O(1)
-
-#### Parameters
-
--   `element` **[Object][47]** the element that will be added to the list.
-
-### unshift
-
-Unshifts an element. i.e. adds an element to the start of the list.
-O(1)
-
-#### Parameters
-
--   `element` **[Object][47]** the element that will be added to the list.
-
-### remove
-
-Removes the element from the list.
-O(1)
-
-#### Parameters
-
--   `element` **[Object][47]** the element that will be removed from the list.
-
-### pop
-
-Pops an element. i.e. returns the last element of the list and gets removed
-from the list.
-O(1)
-
-Returns **[Object][47]** the last element of the list.
-
-### shift
-
-Shifts an element. i.e. returns the first element of the list and gets
-removed from the list.
-O(1)
-
-Returns **[Object][47]** the first element of the list.
-
-### isEmpty
-
-Method to know if our list is empty
-O(1)
-
-Returns **[boolean][49]** true if the list is empty, false otherwise.
-
-### contains
-
-Let us know if the element is contained in the list.
-O(n)
-
-#### Parameters
-
--   `element` **[Object][47]** the element that may or not be in the list.
-
-Returns **[boolean][49]** true if the element is contained false otherwise.
-
-### forEach
-
-forEach implementation for list.
-O(n)
-
-#### Parameters
-
--   `f` **[function][45]** an anonimus function with the behaviour
-                                        desire for each element. (optional, default `console.log`)
-
-### get
-
-Returns the i element of the list.
-O(n)
-
-#### Parameters
-
--   `i` **[number][46]** the index of our element.
-
-Returns **[Object][47]** the element in the i index or null if the i is equal or
-                 bigger than size or i is smaller than 0.
-
-### set
-
-Changes the i element of the list.
-O(n)
-
-#### Parameters
-
--   `i` **[number][46]** the index of our element. Only  if 0&lt;i&lt;this.size
--   `element` **[Object][47]** the new value.
-
-### getIndex
-
-Returns the index of the element searched.
-O(n)
-
-#### Parameters
-
--   `element` **[Object][47]** the element to be searched.
-
-Returns **[number][46]** the index of the element or -1 in case it doesn't exist.
-
-### toArray
-
-Returns an array with all the elements.
-O(n)
-
-Returns **[Array][44]** an array with all the elements in the same order.
 
 [1]: #binarytree
 
@@ -322,67 +153,14 @@ Returns **[Array][44]** an array with all the elements in the same order.
 
 [17]: #toarray
 
-[18]: #list
+[18]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
 
-[19]: #size-1
+[19]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
 
-[20]: #back
+[20]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
 
-[21]: #front
+[21]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
 
-[22]: #add-1
+[22]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
 
-[23]: #parameters-7
-
-[24]: #push
-
-[25]: #parameters-8
-
-[26]: #unshift
-
-[27]: #parameters-9
-
-[28]: #remove-1
-
-[29]: #parameters-10
-
-[30]: #pop
-
-[31]: #shift
-
-[32]: #isempty-1
-
-[33]: #contains-1
-
-[34]: #parameters-11
-
-[35]: #foreach-1
-
-[36]: #parameters-12
-
-[37]: #get
-
-[38]: #parameters-13
-
-[39]: #set
-
-[40]: #parameters-14
-
-[41]: #getindex
-
-[42]: #parameters-15
-
-[43]: #toarray-1
-
-[44]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
-
-[45]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
-
-[46]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
-
-[47]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
-
-[48]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
-
-[49]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
-
+[23]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean

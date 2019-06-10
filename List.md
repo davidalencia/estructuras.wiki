@@ -182,7 +182,7 @@ l.add(item2);
 console.log(l.find(e=>e.y==3));
 ```
 
-Returns **[Object][34]** an array with all the elements found that returned true on
+Returns **[Array][37]** an array with all the elements found that returned true on
                  the condition.
 
 ### forEach

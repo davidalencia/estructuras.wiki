@@ -19,15 +19,21 @@
     -   [isEmpty][15]
     -   [contains][16]
         -   [Parameters][17]
-    -   [forEach][18]
+    -   [findOne][18]
         -   [Parameters][19]
-    -   [get][20]
-        -   [Parameters][21]
-    -   [set][22]
-        -   [Parameters][23]
-    -   [getIndex][24]
+        -   [Examples][20]
+    -   [find][21]
+        -   [Parameters][22]
+        -   [Examples][23]
+    -   [forEach][24]
         -   [Parameters][25]
-    -   [toArray][26]
+    -   [get][26]
+        -   [Parameters][27]
+    -   [set][28]
+        -   [Parameters][29]
+    -   [getIndex][30]
+        -   [Parameters][31]
+    -   [toArray][32]
 
 ## List
 
@@ -36,21 +42,21 @@
 Method to know the size (the number of elements) of our list.
 O(1)
 
-Returns **[number][27]** size, with size >= 0.
+Returns **[number][33]** size, with size >= 0.
 
 ### back
 
 Let us peek the last element of the list.
 O(1)
 
-Returns **[Object][28]** the last element.
+Returns **[Object][34]** the last element.
 
 ### front
 
 Let us peek the last element of the list.
 O(1)
 
-Returns **[Object][28]** the last element.
+Returns **[Object][34]** the last element.
 
 ### add
 
@@ -59,7 +65,7 @@ O(1)
 
 #### Parameters
 
--   `element` **[Object][28]** the element that will be added to the list.
+-   `element` **[Object][34]** the element that will be added to the list.
 
 ### push
 
@@ -68,7 +74,7 @@ O(1)
 
 #### Parameters
 
--   `element` **[Object][28]** the element that will be added to the list.
+-   `element` **[Object][34]** the element that will be added to the list.
 
 ### unshift
 
@@ -77,7 +83,7 @@ O(1)
 
 #### Parameters
 
--   `element` **[Object][28]** the element that will be added to the list.
+-   `element` **[Object][34]** the element that will be added to the list.
 
 ### remove
 
@@ -86,7 +92,7 @@ O(1)
 
 #### Parameters
 
--   `element` **[Object][28]** the element that will be removed from the list.
+-   `element` **[Object][34]** the element that will be removed from the list.
 
 ### pop
 
@@ -94,7 +100,7 @@ Pops an element. i.e. returns the last element of the list and gets removed
 from the list.
 O(1)
 
-Returns **[Object][28]** the last element of the list.
+Returns **[Object][34]** the last element of the list.
 
 ### shift
 
@@ -102,14 +108,14 @@ Shifts an element. i.e. returns the first element of the list and gets
 removed from the list.
 O(1)
 
-Returns **[Object][28]** the first element of the list.
+Returns **[Object][34]** the first element of the list.
 
 ### isEmpty
 
 Method to know if our list is empty
 O(1)
 
-Returns **[boolean][29]** true if the list is empty, false otherwise.
+Returns **[boolean][35]** true if the list is empty, false otherwise.
 
 ### contains
 
@@ -118,9 +124,66 @@ O(n)
 
 #### Parameters
 
--   `element` **[Object][28]** the element that may or not be in the list.
+-   `element` **[Object][34]** the element that may or not be in the list.
 
-Returns **[boolean][29]** true if the element is contained false otherwise.
+Returns **[boolean][35]** true if the element is contained false otherwise.
+
+### findOne
+
+Returns the first element in the list that returns true in the condition
+passed through the anonimus function.
+
+#### Parameters
+
+-   `condition` **[function][36]** an anonimus function with one argument that
+                                 must return a boolean, true if the element is
+                                 the desire element, false otherwise.
+
+#### Examples
+
+```javascript
+var l = new List();
+var item = {
+  x:1,
+  y:3
+}
+l.add(item);
+console.log(l.findOne(e=>e.y==3));
+```
+
+Returns **[Object][34]** the element found or null if no element returned true in
+                 the condition.
+
+### find
+
+Returns all the elements in the list that returns true in the condition
+passed through the anonimus function.
+
+#### Parameters
+
+-   `condition` **[function][36]** an anonimus function with one argument that
+                                 must return a boolean, true if the element is
+                                 the desire element, false otherwise.
+
+#### Examples
+
+```javascript
+var l = new List();
+var item = {
+  x:1,
+  y:3
+}
+l.add(item);
+var item2 = {
+  x:19,
+  y:3
+}
+l.add(item2);
+console.log(l.find(e=>e.y==3));
+```
+
+Returns **[Object][34]** an array with all the elements found that returned true on
+                 the condition.
 
 ### forEach
 
@@ -129,7 +192,7 @@ O(n)
 
 #### Parameters
 
--   `f` **[function][30]** an anonimus function with the behaviour
+-   `f` **[function][36]** an anonimus function with the behaviour
                                         desire for each element. (optional, default `console.log`)
 
 ### get
@@ -139,9 +202,9 @@ O(n)
 
 #### Parameters
 
--   `i` **[number][27]** the index of our element.
+-   `i` **[number][33]** the index of our element.
 
-Returns **[Object][28]** the element in the i index or null if the i is equal or
+Returns **[Object][34]** the element in the i index or null if the i is equal or
                  bigger than size or i is smaller than 0.
 
 ### set
@@ -151,8 +214,8 @@ O(n)
 
 #### Parameters
 
--   `i` **[number][27]** the index of our element. Only  if 0&lt;i&lt;this.size
--   `element` **[Object][28]** the new value.
+-   `i` **[number][33]** the index of our element. Only  if 0&lt;i&lt;this.size
+-   `element` **[Object][34]** the new value.
 
 ### getIndex
 
@@ -161,16 +224,16 @@ O(n)
 
 #### Parameters
 
--   `element` **[Object][28]** the element to be searched.
+-   `element` **[Object][34]** the element to be searched.
 
-Returns **[number][27]** the index of the element or -1 in case it doesn't exist.
+Returns **[number][33]** the index of the element or -1 in case it doesn't exist.
 
 ### toArray
 
 Returns an array with all the elements.
 O(n)
 
-Returns **[Array][31]** an array with all the elements in the same order.
+Returns **[Array][37]** an array with all the elements in the same order.
 
 [1]: #list
 
@@ -206,30 +269,42 @@ Returns **[Array][31]** an array with all the elements in the same order.
 
 [17]: #parameters-4
 
-[18]: #foreach
+[18]: #findone
 
 [19]: #parameters-5
 
-[20]: #get
+[20]: #examples
 
-[21]: #parameters-6
+[21]: #find
 
-[22]: #set
+[22]: #parameters-6
 
-[23]: #parameters-7
+[23]: #examples-1
 
-[24]: #getindex
+[24]: #foreach
 
-[25]: #parameters-8
+[25]: #parameters-7
 
-[26]: #toarray
+[26]: #get
 
-[27]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+[27]: #parameters-8
 
-[28]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+[28]: #set
 
-[29]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+[29]: #parameters-9
 
-[30]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
+[30]: #getindex
 
-[31]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
+[31]: #parameters-10
+
+[32]: #toarray
+
+[33]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+
+[34]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+
+[35]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+
+[36]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
+
+[37]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array

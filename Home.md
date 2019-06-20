@@ -45,6 +45,10 @@ l.forEach((x)=>{
 
 **[BinaryTree][2]**
 
+**[AVLTree][3]**
+
 [1]: https://github.com/davidalencia/estructuras/wiki/List
 
 [2]: https://github.com/davidalencia/estructuras/wiki/BinaryTree
+
+[3]: https://github.com/davidalencia/estructuras/wiki/AVLTree
